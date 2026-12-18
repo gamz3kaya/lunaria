@@ -1,0 +1,18 @@
+release/
+storage/*.log
+app/config.local.php
+database/*.sqlite
+public/uploads/avatars/*
+public/uploads/stories/*
+photo-raw/
+photos-raw/
+
+# not for the public repository
+public/media/
+database/photos.json
+photos-raw/
+tools/
+docs/submission.pdf
+docs/notes.txt
+CLAUDE.md
+public/_v1/

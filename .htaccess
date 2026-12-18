@@ -1,0 +1,10 @@
+# Lunaria — project root.
+# Upload the whole project to the hosting web folder (htdocs / public_html). Visitors only ever
+# reach the public/ folder; app/, database/, content/, storage/ ... stay private.
+Options -Indexes
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^$ public/ [L]
+  RewriteCond %{REQUEST_URI} !^/public/
+  RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>

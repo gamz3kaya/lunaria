@@ -1,0 +1,1608 @@
+{
+  "_readme": "Sitenin tek icerik kaynagi. Yeni sehir: photos-raw/<country>/<city>/ klasoru + asagidaki 'cities' listesine bir kayit. Sonra optimize_photos.py ve build_data.py calistir.",
+  "home": {
+    "name": "Opole",
+    "label": "Home base",
+    "ll": [
+      17.9213,
+      50.6751
+    ]
+  },
+  "trips": [
+    { "stops": ["krakow"] },
+    { "stops": ["prague"] },
+    { "stops": ["berlin"] },
+    { "stops": ["budapest", "vienna"], "return": true },
+    { "stops": ["paris", "brussels", "amsterdam"], "return": true }
+  ],
+  "hero": {
+    "photo": "czechia/prague/img_8368",
+    "alt": "Prague Castle above the Vltava in the evening light"
+  },
+  "finale": {
+    "photo": "germany/berlin/img_8678",
+    "alt": "Autumn view over Berlin from the Reichstag roof"
+  },
+  "featuredDay": {
+    "city": "krakow",
+    "date": "2026-10-10"
+  },
+  "countries": {
+    "poland": {
+      "name": "Poland",
+      "iso": "616",
+      "cover": "poland/krakow/img_8092",
+      "capital": "Warsaw",
+      "population": "≈ 37 million",
+      "currency": "Polish złoty (PLN)",
+      "language": "Polish",
+      "euSince": 2004,
+      "intro": "A country of royal cities, wide rivers and a long, complicated history. Poland has been partitioned, erased from the map and rebuilt — and its cities wear that story openly, from Kraków's untouched Old Town to the rebuilt streets of Warsaw.",
+      "traditions": [
+        "<b>Wigilia</b> — the Christmas Eve supper, traditionally twelve meatless dishes",
+        "<b>Śmigus-dyngus</b> — on Easter Monday people soak each other with water",
+        "<b>Name days</b> are often celebrated as much as birthdays"
+      ],
+      "foods": [
+        "<b>Pierogi</b> — filled dumplings, from potato and cheese to berries",
+        "<b>Żurek</b> — sour rye soup, often served in a bread bowl",
+        "<b>Bigos</b> — hunter's stew of sauerkraut and meat",
+        "<b>Pączki</b> — rose-jam doughnuts, eaten by the dozen on Fat Thursday"
+      ],
+      "geography": [
+        "Baltic coast in the north, the <b>Tatra Mountains</b> in the south",
+        "Highest peak: <b>Rysy</b>, 2,499 m",
+        "The <b>Vistula</b> is its longest river, flowing through Kraków and Warsaw"
+      ],
+      "facts": [
+        "Marie Skłodowska-Curie and Frédéric Chopin were both born in Poland",
+        "Member of the EU since 2004 and of Schengen since 2007",
+        "Poland still uses its own currency, not the euro"
+      ]
+    },
+    "czechia": {
+      "name": "Czechia",
+      "iso": "203",
+      "cover": "czechia/prague/img_8368",
+      "capital": "Prague",
+      "population": "≈ 10.9 million",
+      "currency": "Czech koruna (CZK)",
+      "language": "Czech",
+      "euSince": 2004,
+      "intro": "A small, landlocked country at the heart of Europe, made of Bohemia, Moravia and a slice of Silesia. Castles on almost every hill, spa towns, deep forests — and a capital that survived the wars of the 20th century with its old centre intact.",
+      "traditions": [
+        "<b>Pomlázka</b> — braided willow whips used in Easter Monday customs",
+        "<b>Christmas carp</b> — often bought alive and kept in the bathtub before the holiday",
+        "<b>Mushroom hunting</b> is close to a national sport in autumn"
+      ],
+      "foods": [
+        "<b>Svíčková</b> — marinated beef with cream sauce and dumplings",
+        "<b>Knedlíky</b> — bread and potato dumplings",
+        "<b>Koláče</b> — round pastries with poppy seed, plum or curd cheese",
+        "<b>Pilsner</b> beer, first brewed in Plzeň in 1842"
+      ],
+      "geography": [
+        "Landlocked, bordered by Germany, Poland, Slovakia and Austria",
+        "Highest peak: <b>Sněžka</b>, 1,603 m",
+        "The <b>Vltava</b> runs through Prague before joining the Elbe"
+      ],
+      "facts": [
+        "Czechs are often reported to drink the most beer per person in the world",
+        "Czechoslovakia split peacefully into two countries in 1993",
+        "The word “robot” comes from a 1920 play by the Czech writer Karel Čapek"
+      ]
+    },
+    "germany": {
+      "name": "Germany",
+      "iso": "276",
+      "cover": "germany/berlin/img_8660",
+      "capital": "Berlin",
+      "population": "≈ 84 million",
+      "currency": "Euro (EUR)",
+      "language": "German",
+      "euSince": 1958,
+      "intro": "Sixteen federal states, each with its own character — from the Baltic coast to the Alps, from medieval half-timbered towns to the creative chaos of Berlin. A country that has rebuilt itself more than once, and talks about its past more openly than most.",
+      "traditions": [
+        "<b>Christmas markets</b> — mulled wine and roasted almonds from late November",
+        "<b>Kaffee und Kuchen</b> — the afternoon coffee-and-cake ritual",
+        "<b>Oktoberfest</b> in Munich, which actually starts in September"
+      ],
+      "foods": [
+        "<b>Brezel</b> — the pretzel, especially in the south",
+        "<b>Currywurst</b> — Berlin's favourite street snack",
+        "<b>Bratwurst</b> — every region has its own sausage",
+        "Hundreds of kinds of <b>bread</b>"
+      ],
+      "geography": [
+        "From the North and Baltic seas down to the Alps",
+        "Highest peak: <b>Zugspitze</b>, 2,962 m",
+        "Major rivers: the <b>Rhine</b>, <b>Elbe</b> and <b>Danube</b>"
+      ],
+      "facts": [
+        "A founding member of what became the European Union",
+        "Parts of the Autobahn still have no general speed limit",
+        "Reunified on 3 October 1990, now a national holiday"
+      ]
+    },
+    "austria": {
+      "name": "Austria",
+      "iso": "040",
+      "cover": "austria/vienna/img_9253",
+      "capital": "Vienna",
+      "population": "≈ 9.2 million",
+      "currency": "Euro (EUR)",
+      "language": "German",
+      "euSince": 1995,
+      "intro": "A small country with a very large cultural footprint. Austria was the heart of the Habsburg empire for six centuries, and its capital still carries that grandeur: palaces, opera houses, coffeehouses and Christmas markets, with the Alps just a train ride away.",
+      "traditions": [
+        "<b>Coffeehouse culture</b> — recognised by UNESCO as intangible cultural heritage",
+        "<b>Christkindlmarkt</b> — Advent markets with punch, roasted chestnuts and carousels",
+        "<b>Krampus</b> — the horned companion of St Nicholas, who appears in early December"
+      ],
+      "foods": [
+        "<b>Wiener Schnitzel</b> — a breaded veal cutlet, traditionally served with potato salad",
+        "<b>Sachertorte</b> — dense chocolate cake with apricot jam",
+        "<b>Apfelstrudel</b> — apple strudel in paper-thin pastry",
+        "<b>Tafelspitz</b> — boiled beef, once the emperor's favourite"
+      ],
+      "geography": [
+        "Mostly mountainous: the Alps cover roughly two thirds of the country",
+        "Highest peak: <b>Grossglockner</b>, 3,798 m",
+        "The <b>Danube</b> flows through Vienna"
+      ],
+      "facts": [
+        "Neutral since 1955, and not a member of NATO",
+        "Mozart was born in Salzburg, and Vienna was the home of Beethoven, Haydn and Schubert",
+        "Vienna regularly ranks among the most liveable cities in the world"
+      ]
+    },
+    "hungary": {
+      "name": "Hungary",
+      "iso": "348",
+      "cover": "hungary/budapest/img_9180",
+      "capital": "Budapest",
+      "population": "≈ 9.6 million",
+      "currency": "Hungarian forint (HUF)",
+      "language": "Hungarian",
+      "euSince": 2004,
+      "intro": "A landlocked country on the Danube with a language unlike any of its neighbours. Hungary has been a kingdom, an Ottoman province and half of the Austro-Hungarian Empire, and Budapest, its only real metropolis, wears all those layers at once.",
+      "traditions": [
+        "<b>Thermal bathing</b> — a habit that goes back to Roman and Ottoman times",
+        "<b>Busójárás</b> — masked carnival at Mohács that drives winter away",
+        "<b>Name days</b> are celebrated almost like birthdays"
+      ],
+      "foods": [
+        "<b>Gulyás</b> — beef and paprika soup, much thinner than the stew abroad",
+        "<b>Lángos</b> — deep-fried flatbread with sour cream and cheese",
+        "<b>Kürtőskalács</b> — chimney cake baked over charcoal",
+        "<b>Dobos torta</b> — layered sponge cake with a caramel top"
+      ],
+      "geography": [
+        "Mostly flat: the Great Plain (Alföld) covers the east",
+        "Highest peak: <b>Kékes</b>, 1,014 m",
+        "<b>Lake Balaton</b> is the largest lake in Central Europe"
+      ],
+      "facts": [
+        "Hungarian names are written family name first",
+        "Ernő Rubik invented the Rubik's Cube in Budapest in 1974",
+        "Hungary is in the EU but still uses its own currency, the forint"
+      ]
+    },
+    "netherlands": {
+      "name": "Netherlands",
+      "iso": "528",
+      "cover": "netherlands/amsterdam/img_9792",
+      "capital": "Amsterdam",
+      "population": "≈ 18 million",
+      "currency": "Euro (EUR)",
+      "language": "Dutch",
+      "euSince": 1958,
+      "intro": "A low, flat, crowded country that has spent centuries negotiating with the sea. Canals, dykes, windmills and bicycles are all answers to the same question: how do you live on land that wants to be water?",
+      "traditions": [
+        "<b>King's Day</b> — on 27 April the whole country turns orange",
+        "<b>Sinterklaas</b> — gifts and poems on the evening of 5 December",
+        "<b>Cycling</b> is part of everyday life for almost everyone"
+      ],
+      "foods": [
+        "<b>Stroopwafel</b> — two thin waffles glued with caramel syrup",
+        "<b>Haring</b> — raw herring, eaten with onions",
+        "<b>Bitterballen</b> — crisp, deep-fried ragout balls",
+        "<b>Poffertjes</b> — tiny fluffy pancakes with powdered sugar"
+      ],
+      "geography": [
+        "About a quarter of the country lies <b>below sea level</b>",
+        "Highest point: <b>Vaalserberg</b>, only 322 m",
+        "The Rhine, Meuse and Scheldt all reach the sea here"
+      ],
+      "facts": [
+        "Amsterdam is the capital, but the government sits in The Hague",
+        "A founding member of what became the EU",
+        "Dutch engineers built the Delta Works, one of the largest flood-defence systems in the world"
+      ]
+    },
+    "france": {
+      "name": "France",
+      "iso": "250",
+      "cover": "france/paris/img_9606",
+      "capital": "Paris",
+      "population": "≈ 68 million",
+      "currency": "Euro (EUR)",
+      "language": "French",
+      "euSince": 1958,
+      "intro": "One of the most visited countries on Earth, and one of the most varied: Atlantic and Mediterranean coasts, the Alps and the Pyrenees, vineyards, châteaux and Roman ruins. At its centre, a capital that has defined what a great European city is supposed to be.",
+      "traditions": [
+        "<b>Bastille Day</b> — national holiday on 14 July, with fireworks over the Eiffel Tower",
+        "<b>Galette des Rois</b> — the Epiphany cake with a hidden charm; whoever finds it is king",
+        "<b>Fête de la Musique</b> — free concerts on every corner on 21 June"
+      ],
+      "foods": [
+        "<b>Baguette</b> and <b>croissant</b> — the daily bread and the daily treat",
+        "<b>Fromage</b> — France has well over a thousand kinds of cheese",
+        "<b>Coq au vin</b> — chicken braised in red wine",
+        "<b>Crêpes</b> — thin pancakes, sweet or savoury"
+      ],
+      "geography": [
+        "Highest peak: <b>Mont Blanc</b>, about 4,806 m",
+        "Major rivers: the <b>Loire</b>, <b>Seine</b>, <b>Rhône</b> and <b>Garonne</b>",
+        "Coasts on the Atlantic, the Channel and the Mediterranean"
+      ],
+      "facts": [
+        "A founding member of what became the European Union",
+        "The metric system was created in France during the Revolution",
+        "France is regularly the most visited country in the world"
+      ]
+    },
+    "belgium": {
+      "name": "Belgium",
+      "iso": "056",
+      "cover": "belgium/brussels/img_9727",
+      "capital": "Brussels",
+      "population": "≈ 11.8 million",
+      "currency": "Euro (EUR)",
+      "language": "Dutch, French and German",
+      "euSince": 1958,
+      "intro": "A small country on the border of the Germanic and Latin worlds, with three official languages and more history per square kilometre than most. Medieval guild towns, art nouveau mansions, comics on the walls — and a capital that quietly runs much of Europe.",
+      "traditions": [
+        "<b>Beer culture</b> — Belgian brewing is on UNESCO's intangible heritage list",
+        "<b>Flower Carpet</b> — Brussels covers the Grand-Place in begonias every two years",
+        "<b>Carnival of Binche</b> — a centuries-old parade of Gilles in ostrich-feather hats"
+      ],
+      "foods": [
+        "<b>Frites</b> — fried twice, and served with mayonnaise",
+        "<b>Waffles</b> — light and rectangular in Brussels, dense and caramelised in Liège",
+        "<b>Chocolate</b> and <b>pralines</b>, a Belgian invention",
+        "<b>Moules-frites</b> — mussels with fries"
+      ],
+      "geography": [
+        "Flat coast and polders in the north-west, the forested <b>Ardennes</b> in the south-east",
+        "Highest point: <b>Signal de Botrange</b>, 694 m",
+        "Three regions: Flanders, Wallonia and Brussels-Capital"
+      ],
+      "facts": [
+        "Brussels hosts the main institutions of the European Union",
+        "Tintin and The Smurfs both come from Belgium, as did Adolphe Sax, inventor of the saxophone",
+        "In 2010–11 Belgium went 541 days without a formal government"
+      ]
+    }
+  },
+  "cities": [
+    {
+      "id": "krakow",
+      "country": "poland",
+      "name": "Kraków",
+      "ll": [
+        19.945,
+        50.0647
+      ],
+      "tagline": "Where a dragon sleeps under the hill.",
+      "cover": "poland/krakow/img_8144",
+      "guideCover": "poland/krakow/img_8077",
+      "highlights": [
+        "Wawel Hill",
+        "Kazimierz & Podgórze",
+        "The Vistula boulevards"
+      ],
+      "guide": [
+        [
+          "History",
+          [
+            "Royal capital of Poland until <b>1596</b>, when the court moved to Warsaw",
+            "Its Old Town and Wawel were among the first places on the <b>UNESCO</b> World Heritage list (1978)",
+            "Came through the Second World War largely intact"
+          ]
+        ],
+        [
+          "Landmarks",
+          [
+            "<b>Main Market Square</b> and the Cloth Hall",
+            "<b>St Mary's Basilica</b> &mdash; a trumpet call (hejnał) sounds from its tower every hour",
+            "<b>Wawel</b> Castle and Cathedral"
+          ]
+        ],
+        [
+          "Food",
+          [
+            "<b>Pierogi</b>, sweet or savoury",
+            "<b>Obwarzanek</b>, the braided bread ring sold from street carts",
+            "<b>Zapiekanka</b> at Plac Nowy in Kazimierz, best late at night"
+          ]
+        ],
+        [
+          "Getting around",
+          [
+            "The Old Town is compact and best <b>on foot</b>",
+            "<b>Trams</b> cover Kazimierz, Podgórze and beyond",
+            "A train links the airport with the main station"
+          ]
+        ],
+        [
+          "Hidden gems",
+          [
+            "<b>Podgórze</b> across the Father Bernatek Footbridge",
+            "<b>Krakus Mound</b> for a view over the whole city",
+            "The <b>Vistula boulevards</b> after dark"
+          ]
+        ],
+        [
+          "Traveller tips",
+          [
+            "Be in the Market Square <b>on the hour</b> to hear the hejnał",
+            "Visit Wawel <b>early</b>, before the tour groups",
+            "Kazimierz comes alive in the <b>evening</b>"
+          ]
+        ]
+      ],
+      "intro": "Kraków was Poland's royal capital for over five centuries, and it shows: a vast medieval square, a castle on a hill, a dragon legend and a Jewish quarter that has become the city's creative heart. It is compact enough to walk in a day — and lively enough to keep you for a week.",
+      "duration": "2–3 days",
+      "timeline": [
+        [
+          "c. 1040",
+          "Becomes the capital of the Kingdom of Poland"
+        ],
+        [
+          "1257",
+          "Receives its town charter; the Main Market Square is laid out"
+        ],
+        [
+          "1364",
+          "The Kraków Academy — today's Jagiellonian University — is founded"
+        ],
+        [
+          "1596",
+          "The royal court moves to Warsaw"
+        ],
+        [
+          "1978",
+          "The Old Town and Wawel are among the first sites on the UNESCO list"
+        ],
+        [
+          "2000",
+          "European Capital of Culture"
+        ]
+      ],
+      "landmarks": [
+        {
+          "name": "Main Market Square & Cloth Hall",
+          "photo": "poland/krakow/img_8092",
+          "text": "One of the largest medieval town squares in Europe, laid out in 1257. The Renaissance Cloth Hall at its centre has been a place of trade for centuries — and still is."
+        },
+        {
+          "name": "St Mary's Basilica",
+          "photo": "poland/krakow/img_8094",
+          "text": "Two unequal brick towers. From the taller one a trumpeter plays the hejnał every hour, breaking off mid-melody. Inside waits Veit Stoss's carved wooden altarpiece."
+        },
+        {
+          "name": "Wawel Castle & Cathedral",
+          "photo": "poland/krakow/img_8131",
+          "text": "The coronation and burial place of Polish kings, on a limestone hill above the Vistula. Beneath it lies the Dragon's Den cave."
+        },
+        {
+          "name": "Town Hall Tower",
+          "photo": "poland/krakow/img_8100",
+          "text": "The only part of the old town hall that survived when the rest was pulled down in the 19th century."
+        },
+        {
+          "name": "Eros Bendato",
+          "photo": "poland/krakow/img_8108",
+          "text": "Igor Mitoraj's giant bronze head lies on the square next to the Town Hall Tower — one of the city's favourite photo stops."
+        },
+        {
+          "name": "Juliusz Słowacki Theatre",
+          "photo": "poland/krakow/img_8077",
+          "text": "Opened in 1893 and inspired by the Paris Opéra; still one of Poland's most important stages."
+        }
+      ],
+      "extras": {
+        "Museums": [
+          "<b>Rynek Underground</b> — medieval Kraków beneath the Main Square",
+          "<b>Oskar Schindler's Enamel Factory</b> — the city under occupation",
+          "<b>Czartoryski Museum</b> — home of Leonardo's Lady with an Ermine"
+        ],
+        "Shopping": [
+          "Amber, lace and woodwork in the <b>Cloth Hall</b> stalls",
+          "Vintage and antiques around <b>Kazimierz</b>",
+          "<b>Galeria Krakowska</b> next to the main station"
+        ],
+        "Free things to do": [
+          "Walk the <b>Planty</b>, the park ring around the Old Town",
+          "Wander the <b>Wawel</b> courtyards and hill",
+          "Listen to the <b>hejnał</b> on the hour"
+        ],
+        "Day trips": [
+          "<b>Wieliczka Salt Mine</b> — chapels carved from salt",
+          "<b>Auschwitz-Birkenau</b> Memorial and Museum",
+          "<b>Zakopane</b> and the Tatra Mountains"
+        ]
+      }
+    },
+    {
+      "id": "prague",
+      "country": "czechia",
+      "name": "Praha",
+      "ll": [
+        14.4378,
+        50.0755
+      ],
+      "tagline": "A hundred spires, and a story behind every one.",
+      "cover": "czechia/prague/img_8419",
+      "guideCover": "czechia/prague/img_8352",
+      "highlights": [
+        "Old Town lanes",
+        "The Dancing House",
+        "The Vltava at dusk"
+      ],
+      "guide": [
+        [
+          "History",
+          [
+            "Flourished under Emperor <b>Charles IV</b> in the 14th century",
+            "The <b>Velvet Revolution</b> of 1989 ended communist rule peacefully",
+            "The historic centre has been a <b>UNESCO</b> site since 1992"
+          ]
+        ],
+        [
+          "Landmarks",
+          [
+            "<b>Charles Bridge</b> and its baroque statues",
+            "<b>Prague Castle</b> and St Vitus Cathedral",
+            "The <b>Astronomical Clock</b> on Old Town Square, first installed in 1410"
+          ]
+        ],
+        [
+          "Food",
+          [
+            "<b>Svíčková</b> &mdash; beef in a creamy vegetable sauce with dumplings",
+            "Czech beer: the <b>pilsner</b> style was born in Plzeň in 1842",
+            "<b>Trdelník</b> is everywhere &mdash; tasty, but a tourist favourite rather than a tradition"
+          ]
+        ],
+        [
+          "Getting around",
+          [
+            "Three <b>metro</b> lines: A, B and C",
+            "<b>Trams</b>, including night trams",
+            "The centre is very <b>walkable</b>"
+          ]
+        ],
+        [
+          "Hidden gems",
+          [
+            "<b>Čertovka</b> and Kampa Island",
+            "<b>Vyšehrad</b>, the quieter castle on the river",
+            "<b>Letná Park</b> for the classic bridges view"
+          ]
+        ],
+        [
+          "Traveller tips",
+          [
+            "Cross Charles Bridge at <b>sunrise</b> or very late",
+            "Check the rate before using an <b>exchange office</b>",
+            "Walk the Old Town lanes <b>after 9 pm</b> &mdash; that is when the lanterns win"
+          ]
+        ]
+      ],
+      "intro": "Prague grew around a castle on a hill and a bridge over the Vltava, and has kept almost everything since: Gothic towers, baroque churches, art nouveau cafés and, between them, some very modern provocations. It is a city to get lost in — preferably early in the morning or late at night.",
+      "duration": "3–4 days",
+      "timeline": [
+        [
+          "c. 880",
+          "Prague Castle is founded"
+        ],
+        [
+          "1348",
+          "Charles IV founds Charles University"
+        ],
+        [
+          "1357",
+          "Construction of Charles Bridge begins"
+        ],
+        [
+          "1410",
+          "The Astronomical Clock is installed on the Old Town Hall"
+        ],
+        [
+          "1618",
+          "The Defenestration of Prague helps trigger the Thirty Years' War"
+        ],
+        [
+          "1989",
+          "The Velvet Revolution ends communist rule"
+        ],
+        [
+          "1993",
+          "Becomes the capital of the independent Czech Republic"
+        ]
+      ],
+      "landmarks": [
+        {
+          "name": "Prague Castle & St Vitus Cathedral",
+          "photo": "czechia/prague/img_8419",
+          "text": "One of the largest castle complexes in the world. Its Gothic cathedral took almost six centuries to finish, from 1344 to 1929."
+        },
+        {
+          "name": "Charles Bridge",
+          "photo": "czechia/prague/img_8355",
+          "text": "Begun in 1357 under Charles IV and lined with around thirty baroque statues. For centuries it was the only bridge across the Vltava."
+        },
+        {
+          "name": "Powder Tower",
+          "photo": "czechia/prague/img_8395",
+          "text": "A 15th-century Gothic gate to the Old Town, later used to store gunpowder — which gave it its name."
+        },
+        {
+          "name": "The Dancing House",
+          "photo": "czechia/prague/img_8373",
+          "text": "Vlado Milunić and Frank Gehry's 1996 building, nicknamed “Fred and Ginger”."
+        },
+        {
+          "name": "National Theatre",
+          "photo": "czechia/prague/img_8345",
+          "text": "A neo-Renaissance landmark on the river, built with money collected from ordinary Czechs — a symbol of the national revival."
+        },
+        {
+          "name": "Metalmorphosis",
+          "photo": "czechia/prague/img_8329",
+          "text": "David Černý's rotating stainless-steel head of Franz Kafka, unveiled in 2014."
+        }
+      ],
+      "extras": {
+        "Museums": [
+          "<b>National Museum</b> at the top of Wenceslas Square",
+          "<b>Jewish Museum</b> — synagogues and the Old Jewish Cemetery in Josefov",
+          "<b>Mucha Museum</b> — the master of art nouveau posters"
+        ],
+        "Shopping": [
+          "Designer boutiques on <b>Pařížská</b> street",
+          "The open-air <b>Havelská market</b> in the Old Town",
+          "Bohemian crystal and garnets — buy from reputable shops"
+        ],
+        "Free things to do": [
+          "Cross <b>Charles Bridge</b> at dawn",
+          "Explore the courtyards of <b>Prague Castle</b>",
+          "The views from <b>Letná Park</b> and <b>Vyšehrad</b>"
+        ],
+        "Day trips": [
+          "<b>Kutná Hora</b> and the Sedlec Ossuary",
+          "<b>Karlštejn Castle</b>, built by Charles IV",
+          "<b>Český Krumlov</b>, if you have a long day"
+        ]
+      }
+    },
+    {
+      "id": "berlin",
+      "country": "germany",
+      "name": "Berlin",
+      "ll": [
+        13.405,
+        52.52
+      ],
+      "tagline": "A city that never stops rewriting itself.",
+      "cover": "germany/berlin/img_8836",
+      "guideCover": "germany/berlin/img_8822",
+      "highlights": [
+        "The Reichstag dome",
+        "Checkpoint Charlie",
+        "East Side Gallery"
+      ],
+      "guide": [
+        [
+          "History",
+          [
+            "Divided by the <b>Berlin Wall</b> from 1961 to 1989",
+            "Capital of reunified Germany since <b>1990</b>",
+            "The Reichstag got its glass dome in <b>1999</b>"
+          ]
+        ],
+        [
+          "Landmarks",
+          [
+            "<b>Brandenburg Gate</b>",
+            "The <b>Reichstag dome</b> &mdash; free, but register online in advance",
+            "<b>Museum Island</b>, a UNESCO site on the Spree"
+          ]
+        ],
+        [
+          "Food",
+          [
+            "<b>Currywurst</b>, the classic Berlin snack",
+            "<b>Döner kebab</b>, which became a Berlin staple",
+            "Coffee and pastries in <b>Kreuzberg</b>"
+          ]
+        ],
+        [
+          "Getting around",
+          [
+            "<b>U-Bahn</b> and <b>S-Bahn</b>; most sights are in fare zones A and B",
+            "Trams mostly run in the former <b>East</b>",
+            "Distances are big &mdash; a day ticket pays off"
+          ]
+        ],
+        [
+          "Hidden gems",
+          [
+            "<b>East Side Gallery</b> at dusk",
+            "<b>Oberbaum Bridge</b> as the yellow U1 train crosses",
+            "<b>Tempelhofer Feld</b>, a former airport turned park"
+          ]
+        ],
+        [
+          "Traveller tips",
+          [
+            "Most shops are <b>closed on Sundays</b>",
+            "Carry some <b>cash</b> &mdash; not every café takes cards",
+            "Unter den Linden is at its best <b>at night</b>"
+          ]
+        ]
+      ],
+      "intro": "Berlin is less a finished city than a work in progress. Imperial boulevards, Cold War scars, glass parliament domes and walls covered in art all sit side by side, and every neighbourhood feels like a different city. Give it time — Berlin rewards wandering.",
+      "duration": "3–4 days",
+      "timeline": [
+        [
+          "1237",
+          "First documented mention of Cölln, Berlin's twin town"
+        ],
+        [
+          "1791",
+          "The Brandenburg Gate is completed"
+        ],
+        [
+          "1871",
+          "Becomes capital of the German Empire"
+        ],
+        [
+          "1961",
+          "The Berlin Wall divides the city"
+        ],
+        [
+          "1989",
+          "The Wall falls on 9 November"
+        ],
+        [
+          "1990",
+          "German reunification"
+        ],
+        [
+          "1999",
+          "The Bundestag moves into the renovated Reichstag"
+        ]
+      ],
+      "landmarks": [
+        {
+          "name": "Brandenburg Gate",
+          "photo": "germany/berlin/img_8660",
+          "text": "Completed in 1791 and crowned by the Quadriga. Once trapped beside the Wall, it became the symbol of a reunited city."
+        },
+        {
+          "name": "Reichstag & its dome",
+          "photo": "germany/berlin/img_8627",
+          "text": "Home of the German parliament. Climb the spiral ramp of the glass dome — free, with advance registration."
+        },
+        {
+          "name": "Memorial to the Murdered Jews of Europe",
+          "photo": "germany/berlin/img_8648",
+          "text": "A field of 2,711 concrete slabs, opened in 2005. Walk into it, and the ground and the city slowly disappear."
+        },
+        {
+          "name": "East Side Gallery",
+          "photo": "germany/berlin/img_8822",
+          "text": "The longest surviving stretch of the Wall, painted by artists from around the world in 1990."
+        },
+        {
+          "name": "Oberbaum Bridge",
+          "photo": "germany/berlin/img_8836",
+          "text": "A double-decker brick bridge over the Spree, with the yellow U1 on top. During division it was a border crossing."
+        },
+        {
+          "name": "Checkpoint Charlie",
+          "photo": "germany/berlin/img_8761",
+          "text": "The best-known crossing point between East and West Berlin during the Cold War."
+        }
+      ],
+      "extras": {
+        "Museums": [
+          "<b>Museum Island</b> — five museums on the Spree, a UNESCO site",
+          "<b>Berlin Wall Memorial</b> on Bernauer Straße",
+          "<b>Topography of Terror</b> — on the site of the former Gestapo headquarters"
+        ],
+        "Shopping": [
+          "<b>Kurfürstendamm</b> and the KaDeWe department store",
+          "The Sunday flea market at <b>Mauerpark</b>",
+          "Independent shops in <b>Kreuzberg</b> and <b>Friedrichshain</b>"
+        ],
+        "Free things to do": [
+          "The <b>Reichstag dome</b> (register in advance)",
+          "<b>East Side Gallery</b> and the Berlin Wall Memorial",
+          "Walk or cycle across <b>Tempelhofer Feld</b>"
+        ],
+        "Day trips": [
+          "<b>Potsdam</b> and the palaces of Sanssouci",
+          "The lakes of <b>Wannsee</b>",
+          "<b>Spreewald</b> — canals, forests and pickled gherkins"
+        ]
+      }
+    },
+    {
+      "id": "vienna",
+      "country": "austria",
+      "name": "Vienna",
+      "ll": [
+        16.3738,
+        48.2082
+      ],
+      "tagline": "An empire's capital that never took its crown off.",
+      "cover": "austria/vienna/img_9253",
+      "guideCover": "austria/vienna/img_9292",
+      "highlights": [
+        "St Stephen's Cathedral",
+        "The Rathaus at night",
+        "Christmas markets"
+      ],
+      "guide": [
+        [
+          "History",
+          [
+            "Capital of the <b>Habsburg</b> monarchy for over six centuries",
+            "The Ottomans besieged it twice, in <b>1529</b> and <b>1683</b>",
+            "The <b>historic centre</b> has been a UNESCO World Heritage site since 2001"
+          ]
+        ],
+        [
+          "Landmarks",
+          [
+            "<b>St Stephen's Cathedral</b> (Stephansdom) in the very centre",
+            "The <b>Hofburg</b>, the former imperial palace",
+            "The <b>Rathaus</b>, <b>Parliament</b> and <b>State Opera</b> along the Ringstrasse"
+          ]
+        ],
+        [
+          "Food",
+          [
+            "<b>Wiener Schnitzel</b>, the national classic",
+            "<b>Sachertorte</b> and coffee in a traditional <b>Kaffeehaus</b>",
+            "<b>Punsch</b> and roasted chestnuts at the Advent markets"
+          ]
+        ],
+        [
+          "Getting around",
+          [
+            "Excellent <b>U-Bahn</b>, tram and bus network on one ticket system",
+            "The Ringstrasse is perfect for a <b>tram ride</b> past the big sights",
+            "The old centre is compact and easy to <b>walk</b>"
+          ]
+        ],
+        [
+          "Hidden gems",
+          [
+            "The courtyards and passages of the <b>Innere Stadt</b>",
+            "The <b>Hundertwasserhaus</b>, a fairy-tale apartment block",
+            "Evening light on the <b>Rathausplatz</b> during Advent"
+          ]
+        ],
+        [
+          "Traveller tips",
+          [
+            "In a Kaffeehaus nobody will <b>rush you</b> — a single coffee can last an afternoon",
+            "Most shops are <b>closed on Sundays</b>",
+            "Visit the cathedral <b>early</b>, then walk the Christmas lights at dusk"
+          ]
+        ]
+      ],
+      "intro": "Vienna is a city of grand gestures. Palaces and boulevards built for an empire, concert halls where Mozart and Beethoven performed, coffeehouses that treat time as a luxury. In late November, with the Advent markets glowing under every facade, it feels like a stage set for the whole winter.",
+      "duration": "2–3 days",
+      "timeline": [
+        [
+          "1st c. AD",
+          "The Romans build the military camp of Vindobona"
+        ],
+        [
+          "1156",
+          "Becomes the capital of the Duchy of Austria"
+        ],
+        [
+          "1365",
+          "The University of Vienna is founded"
+        ],
+        [
+          "1683",
+          "The second Ottoman siege is broken"
+        ],
+        [
+          "1857",
+          "Emperor Franz Joseph orders the walls torn down to build the Ringstrasse"
+        ],
+        [
+          "1918",
+          "The Habsburg monarchy ends"
+        ],
+        [
+          "2001",
+          "The historic centre joins the UNESCO World Heritage list"
+        ]
+      ],
+      "landmarks": [
+        {
+          "name": "St Stephen's Cathedral",
+          "photo": "austria/vienna/img_9267",
+          "text": "The Gothic heart of Vienna, with a patterned tile roof and a south tower rising 136 m. Its stone has been carved and recarved for eight centuries."
+        },
+        {
+          "name": "Hofburg Palace",
+          "photo": "austria/vienna/img_9292",
+          "text": "The residence of the Habsburgs for centuries, and today the seat of the Austrian president. Its curved wings and gates open onto Heldenplatz and Michaelerplatz."
+        },
+        {
+          "name": "Vienna City Hall",
+          "photo": "austria/vienna/img_9372",
+          "text": "A neo-Gothic palace of stone lace completed in 1883. In Advent the square in front of it turns into one of the city's biggest Christmas markets."
+        },
+        {
+          "name": "Karlskirche",
+          "photo": "austria/vienna/img_9335",
+          "text": "A baroque church with a green dome and two giant columns, built after the plague of 1713 and finished in 1737."
+        },
+        {
+          "name": "Austrian Parliament",
+          "photo": "austria/vienna/img_9383",
+          "text": "A Greek-revival temple by Theophil Hansen, opened in 1883, with a fountain of Pallas Athena, goddess of wisdom, in front."
+        },
+        {
+          "name": "Hundertwasserhaus",
+          "photo": "austria/vienna/img_9388",
+          "text": "Friedensreich Hundertwasser's colourful municipal housing, completed in 1985 with no straight lines and trees growing from the balconies."
+        }
+      ],
+      "extras": {
+        "Museums": [
+          "<b>Kunsthistorisches Museum</b> — the Habsburgs' art collection",
+          "<b>Naturhistorisches Museum</b> — facing it across Maria-Theresien-Platz",
+          "<b>Albertina</b> — from Dürer to Monet"
+        ],
+        "Shopping": [
+          "Elegant arcades along <b>Graben</b> and <b>Kohlmarkt</b>",
+          "<b>Mariahilfer Straße</b>, Vienna's main shopping street",
+          "Christmas gifts at the <b>Advent markets</b>"
+        ],
+        "Free things to do": [
+          "Step inside <b>St Stephen's</b> nave and walk around the cathedral",
+          "Stroll the <b>Ringstrasse</b> and its parks",
+          "Admire the <b>Rathausplatz</b> lights in Advent"
+        ],
+        "Day trips": [
+          "<b>Schönbrunn Palace</b> — still within the city limits",
+          "The <b>Wachau</b> valley by train or boat",
+          "<b>Bratislava</b>, barely an hour away on the Danube"
+        ]
+      }
+    },
+    {
+      "id": "budapest",
+      "country": "hungary",
+      "name": "Budapest",
+      "ll": [
+        19.0402,
+        47.4979
+      ],
+      "tagline": "Two cities on one river, wearing gold.",
+      "cover": "hungary/budapest/img_9180",
+      "guideCover": "hungary/budapest/img_9005",
+      "highlights": [
+        "Parliament across the Danube",
+        "Fisherman's Bastion",
+        "New York Café"
+      ],
+      "guide": [
+        [
+          "History",
+          [
+            "Created in <b>1873</b> by merging Buda, Óbuda and Pest",
+            "Buda was under <b>Ottoman</b> rule from 1541 until 1686",
+            "The Danube banks and Buda Castle quarter are a <b>UNESCO</b> site (1987)"
+          ]
+        ],
+        [
+          "Landmarks",
+          [
+            "<b>Hungarian Parliament</b> on the Pest bank",
+            "<b>Chain Bridge</b> and <b>Buda Castle</b>",
+            "<b>Matthias Church</b> and <b>Fisherman's Bastion</b>"
+          ]
+        ],
+        [
+          "Food",
+          [
+            "<b>Gulyás</b> and <b>lángos</b>",
+            "<b>Kürtőskalács</b>, chimney cake, at every market",
+            "A coffee-and-cake break in a historic <b>café</b>"
+          ]
+        ],
+        [
+          "Getting around",
+          [
+            "The <b>M1</b> metro opened in 1896 and is among the oldest in the world",
+            "<b>Tram 2</b> runs along the Danube with a view all the way",
+            "The Castle Hill <b>funicular</b> and the bridges make Buda easy to reach"
+          ]
+        ],
+        [
+          "Hidden gems",
+          [
+            "The <b>Shoes on the Danube</b> memorial on the Pest bank",
+            "<b>Gellért Hill</b> for the best sunset view",
+            "The covered <b>passages</b> and courtyards around Váci utca"
+          ]
+        ],
+        [
+          "Traveller tips",
+          [
+            "Cross the <b>Chain Bridge</b> on foot — in daylight and again after dark",
+            "Pay in <b>forint</b>; euros are rarely accepted at a fair rate",
+            "Validate your <b>ticket</b> — inspectors are common"
+          ]
+        ]
+      ],
+      "intro": "Budapest sits on both banks of the Danube and feels like two cities in one: hilly, quiet Buda with its castle and Pest, flat and lively, with the grand boulevards. Add thermal baths, ruin bars, golden cafés and a Parliament that looks like a Gothic cathedral turned inside out, and you have one of Europe's most photogenic capitals.",
+      "duration": "3–4 days",
+      "timeline": [
+        [
+          "1241",
+          "The Mongol invasion devastates Buda and Pest"
+        ],
+        [
+          "1541",
+          "The Ottomans capture Buda"
+        ],
+        [
+          "1686",
+          "Habsburg forces retake Buda"
+        ],
+        [
+          "1849",
+          "The Chain Bridge opens, the first permanent bridge across the Danube here"
+        ],
+        [
+          "1873",
+          "Buda, Óbuda and Pest merge into one city"
+        ],
+        [
+          "1896",
+          "Millennium celebrations; the M1 metro and Liberty Bridge open"
+        ],
+        [
+          "1987",
+          "The Danube banks and Buda Castle quarter are listed by UNESCO"
+        ]
+      ],
+      "landmarks": [
+        {
+          "name": "Hungarian Parliament",
+          "photo": "hungary/budapest/img_9180",
+          "text": "A neo-Gothic giant by Imre Steindl, inaugurated in 1896 and completed in 1904. Seen from the Buda bank at night, lit gold, it is the city's postcard."
+        },
+        {
+          "name": "Széchenyi Chain Bridge",
+          "photo": "hungary/budapest/img_8918",
+          "text": "Opened in 1849, guarded by stone lions at each end. It was the first permanent bridge to link Buda and Pest."
+        },
+        {
+          "name": "Matthias Church",
+          "photo": "hungary/budapest/img_9005",
+          "text": "A Gothic church on Castle Hill with a roof of coloured Zsolnay tiles. Hungarian kings were crowned here."
+        },
+        {
+          "name": "Fisherman's Bastion",
+          "photo": "hungary/budapest/img_9026",
+          "text": "A fairytale terrace of white stone arcades and seven towers, built between 1895 and 1902, with one of the best views of the Danube."
+        },
+        {
+          "name": "Buda Castle",
+          "photo": "hungary/budapest/img_9111",
+          "text": "The palace complex on Castle Hill, rebuilt many times since the 13th century. Today it houses the National Gallery and the Budapest History Museum."
+        },
+        {
+          "name": "New York Café",
+          "photo": "hungary/budapest/img_8970",
+          "text": "Opened in 1894 and said to be one of the most beautiful cafés in the world: gilded ceilings, marble columns and a live pianist."
+        }
+      ],
+      "extras": {
+        "Museums": [
+          "<b>Hungarian National Gallery</b> in Buda Castle",
+          "<b>Hungarian National Museum</b>",
+          "<b>House of Terror</b> — on the 20th-century dictatorships"
+        ],
+        "Shopping": [
+          "<b>Great Market Hall</b> — paprika, salami and souvenirs",
+          "<b>Váci utca</b> and the boutiques around it",
+          "Christmas market crafts and handmade gifts"
+        ],
+        "Free things to do": [
+          "Walk the <b>Chain Bridge</b> and the Danube promenade",
+          "Climb <b>Gellért Hill</b> for the view",
+          "Wander the courtyards of <b>Buda Castle</b>"
+        ],
+        "Day trips": [
+          "<b>Szentendre</b>, a small baroque town on the Danube",
+          "<b>Esztergom</b> and its giant basilica",
+          "The <b>Danube Bend</b> at Visegrád"
+        ]
+      }
+    },
+    {
+      "id": "paris",
+      "country": "france",
+      "name": "Paris",
+      "ll": [
+        2.3522,
+        48.8566
+      ],
+      "tagline": "Every street is a painting someone already loved.",
+      "cover": "france/paris/img_9606",
+      "guideCover": "france/paris/img_9644",
+      "highlights": [
+        "The Eiffel Tower",
+        "The Louvre",
+        "Notre-Dame reborn"
+      ],
+      "guide": [
+        [
+          "History",
+          [
+            "Began as the Gaulish and Roman town of <b>Lutetia</b> on the Île de la Cité",
+            "The centre of the <b>French Revolution</b> in 1789",
+            "Rebuilt by <b>Baron Haussmann</b> in the 1850s–60s, which gave it its wide boulevards"
+          ]
+        ],
+        [
+          "Landmarks",
+          [
+            "<b>Eiffel Tower</b>, built for the 1889 World's Fair",
+            "<b>Notre-Dame</b> and <b>Sainte-Chapelle</b> on the Île de la Cité",
+            "The <b>Louvre</b> and its glass pyramid"
+          ]
+        ],
+        [
+          "Food",
+          [
+            "A fresh <b>baguette</b> or <b>croissant</b> from a boulangerie",
+            "<b>Crêpes</b> from a street stand",
+            "Cheese, wine and a long <b>bistro</b> dinner"
+          ]
+        ],
+        [
+          "Getting around",
+          [
+            "The <b>Métro</b> reaches almost everywhere, with RER lines for the suburbs",
+            "A <b>Navigo</b> pass or tickets bought in advance save time",
+            "The centre is best discovered <b>on foot</b>"
+          ]
+        ],
+        [
+          "Hidden gems",
+          [
+            "<b>Montmartre</b>'s quiet back streets away from the steps of Sacré-Cœur",
+            "The <b>Palais Garnier</b> interior",
+            "<b>Shakespeare and Company</b> on the Left Bank"
+          ]
+        ],
+        [
+          "Traveller tips",
+          [
+            "Book the <b>Louvre</b> with a time slot in advance",
+            "The Eiffel Tower <b>sparkles</b> for five minutes at the start of every hour after dark",
+            "Keep an eye on your bag in the <b>Métro</b> and at big sights"
+          ]
+        ]
+      ],
+      "intro": "Paris does not need an introduction, and still manages to surprise. Gothic cathedrals, glass pyramids, golden opera halls and cobbled hills: everything you know from photographs is there, but the city is bigger, more detailed and more lived-in than any photograph can suggest. Two days barely open the door.",
+      "duration": "3–5 days",
+      "timeline": [
+        [
+          "c. 250 BC",
+          "The Parisii settle on the Seine"
+        ],
+        [
+          "1163",
+          "Construction of Notre-Dame begins"
+        ],
+        [
+          "1248",
+          "Sainte-Chapelle is consecrated"
+        ],
+        [
+          "1793",
+          "The Louvre opens as a public museum"
+        ],
+        [
+          "1875",
+          "The Palais Garnier opera house opens"
+        ],
+        [
+          "1889",
+          "The Eiffel Tower is completed for the World's Fair"
+        ],
+        [
+          "2024",
+          "Notre-Dame reopens five years after the fire of 2019"
+        ]
+      ],
+      "landmarks": [
+        {
+          "name": "Eiffel Tower",
+          "photo": "france/paris/img_9674",
+          "text": "Gustave Eiffel's iron tower, 330 m tall, was meant to be temporary when it was built for the 1889 World's Fair. It became the symbol of the whole country."
+        },
+        {
+          "name": "Notre-Dame de Paris",
+          "photo": "france/paris/img_9644",
+          "text": "The Gothic cathedral on the Île de la Cité, begun in 1163. After the fire of 2019 it reopened in December 2024, and its interior glows again."
+        },
+        {
+          "name": "Louvre Pyramid",
+          "photo": "france/paris/img_9528",
+          "text": "I. M. Pei's glass pyramid opened in 1989 as the entrance to the Louvre, the largest art museum in the world."
+        },
+        {
+          "name": "Sacré-Cœur",
+          "photo": "france/paris/img_9458",
+          "text": "A white basilica on top of Montmartre, completed in 1914, with a view over all of Paris from its steps."
+        },
+        {
+          "name": "Palais Garnier",
+          "photo": "france/paris/img_9534",
+          "text": "Charles Garnier's opera house, opened in 1875, a riot of marble, gold and velvet. It inspired the novel The Phantom of the Opera."
+        },
+        {
+          "name": "Sainte-Chapelle",
+          "photo": "france/paris/img_9628",
+          "text": "A royal chapel built in the 1240s for Louis IX. Its walls are almost entirely stained glass, fifteen windows of biblical scenes."
+        }
+      ],
+      "extras": {
+        "Museums": [
+          "<b>Louvre</b> — the Mona Lisa and about 35,000 other works on display",
+          "<b>Musée d'Orsay</b> — Impressionists in a former train station",
+          "<b>Musée de l'Orangerie</b> — Monet's Water Lilies"
+        ],
+        "Shopping": [
+          "<b>Galeries Lafayette</b> and Printemps near the Opéra",
+          "The boutiques of <b>Le Marais</b>",
+          "Antiques at the <b>Saint-Ouen</b> flea market"
+        ],
+        "Free things to do": [
+          "Walk the <b>Seine</b> embankments, a UNESCO site",
+          "Climb the steps of <b>Sacré-Cœur</b> for the view",
+          "Stroll the <b>Jardin du Luxembourg</b>"
+        ],
+        "Day trips": [
+          "<b>Versailles</b> — the palace and gardens of Louis XIV",
+          "<b>Giverny</b> — Monet's house and garden",
+          "<b>Fontainebleau</b> — a royal château and forest"
+        ]
+      }
+    },
+    {
+      "id": "brussels",
+      "country": "belgium",
+      "name": "Brussels",
+      "ll": [
+        4.3517,
+        50.8503
+      ],
+      "tagline": "Gold guildhalls, comic heroes and a very serious waffle.",
+      "cover": "belgium/brussels/img_9727",
+      "guideCover": "belgium/brussels/img_9763",
+      "highlights": [
+        "Grand-Place",
+        "Galeries Royales Saint-Hubert",
+        "Comic-strip murals"
+      ],
+      "guide": [
+        [
+          "History",
+          [
+            "Traditionally founded around <b>979</b> on an island in the river Senne",
+            "The Grand-Place was almost entirely destroyed by French bombardment in <b>1695</b> and rebuilt by the guilds",
+            "The <b>Belgian Revolution</b> began here in 1830"
+          ]
+        ],
+        [
+          "Landmarks",
+          [
+            "<b>Grand-Place</b> — a UNESCO World Heritage site since 1998",
+            "<b>Manneken Pis</b>, the city's tiny bronze mascot",
+            "The <b>Royal Galleries of Saint-Hubert</b>"
+          ]
+        ],
+        [
+          "Food",
+          [
+            "<b>Waffles</b>, from a street stand",
+            "<b>Frites</b> with mayonnaise",
+            "<b>Chocolate</b> and pralines from the small shops"
+          ]
+        ],
+        [
+          "Getting around",
+          [
+            "The centre is <b>compact</b> — most sights are a short walk from the Grand-Place",
+            "<b>Metro</b> and <b>tram</b> lines for the rest of the city",
+            "Fast trains connect Brussels with <b>Bruges</b>, <b>Ghent</b> and <b>Antwerp</b>"
+          ]
+        ],
+        [
+          "Hidden gems",
+          [
+            "<b>Comic-strip murals</b> painted on walls across the centre",
+            "The <b>Mont des Arts</b> garden and its view",
+            "The <b>Old England</b> art nouveau building"
+          ]
+        ],
+        [
+          "Traveller tips",
+          [
+            "See the Grand-Place <b>twice</b>: in daylight, then after dark when it is lit",
+            "<b>Manneken Pis</b> is small — the fun is in the costumes",
+            "Shops are usually <b>closed on Sundays</b> outside the tourist streets"
+          ]
+        ]
+      ],
+      "intro": "Brussels is a city of layers. A medieval guildhall square, bold art nouveau, comic-strip heroes on the walls, EU offices and some of the best chocolate in the world all share a few square kilometres. It is small enough to cover in a day and quirky enough to want more.",
+      "duration": "1–2 days",
+      "timeline": [
+        [
+          "c. 979",
+          "Traditional founding date of the city"
+        ],
+        [
+          "1695",
+          "The Grand-Place is destroyed by French bombardment and rebuilt by the guilds"
+        ],
+        [
+          "1830",
+          "The Belgian Revolution begins in Brussels"
+        ],
+        [
+          "1847",
+          "The Royal Galleries of Saint-Hubert open"
+        ],
+        [
+          "1893",
+          "Victor Horta builds the Hôtel Tassel, a first landmark of art nouveau"
+        ],
+        [
+          "1958",
+          "Expo 58 and the Atomium; Brussels becomes the seat of the European institutions"
+        ],
+        [
+          "1998",
+          "The Grand-Place joins the UNESCO World Heritage list"
+        ]
+      ],
+      "landmarks": [
+        {
+          "name": "Grand-Place guildhalls",
+          "photo": "belgium/brussels/img_9719",
+          "text": "The square's baroque guildhouses were rebuilt in just a few years after the bombardment of 1695, each decorated in gold with symbols of its trade."
+        },
+        {
+          "name": "Town Hall",
+          "photo": "belgium/brussels/img_9713",
+          "text": "A Gothic masterpiece from the 15th century, with a 96 m tower topped by a statue of St Michael, patron saint of the city."
+        },
+        {
+          "name": "Maison du Roi",
+          "photo": "belgium/brussels/img_9727",
+          "text": "Opposite the Town Hall, this neo-Gothic building rebuilt in the 19th century houses the Brussels City Museum."
+        },
+        {
+          "name": "Manneken Pis",
+          "photo": "belgium/brussels/img_9735",
+          "text": "A small 17th-century bronze statue and a city icon. His wardrobe holds over a thousand costumes, and here he is dressed for the holidays."
+        },
+        {
+          "name": "Royal Galleries of Saint-Hubert",
+          "photo": "belgium/brussels/img_9763",
+          "text": "Opened in 1847 under a glass roof, among the first covered shopping arcades in Europe, with chocolatiers, bookshops and cafés."
+        },
+        {
+          "name": "Old England",
+          "photo": "belgium/brussels/img_9773",
+          "text": "A wrought-iron and glass building from 1899, an art nouveau showpiece that now houses the Musical Instruments Museum."
+        }
+      ],
+      "extras": {
+        "Museums": [
+          "<b>Magritte Museum</b> — the surrealist's largest collection",
+          "<b>Belgian Comic Strip Center</b> — in a Horta building",
+          "<b>Musical Instruments Museum</b> — inside Old England"
+        ],
+        "Shopping": [
+          "<b>Chocolate</b> at Neuhaus, Pierre Marcolini and many others",
+          "<b>Rue Neuve</b> for high-street shopping",
+          "Antiques around the <b>Sablon</b>"
+        ],
+        "Free things to do": [
+          "See the <b>Grand-Place</b> in the evening light show",
+          "Spot the <b>comic-strip murals</b> on a free walking route",
+          "Enjoy the <b>Mont des Arts</b> gardens"
+        ],
+        "Day trips": [
+          "<b>Bruges</b> — canals and medieval streets",
+          "<b>Ghent</b> — castle, canals and cathedral",
+          "<b>Antwerp</b> — fashion, diamonds and a grand station"
+        ]
+      }
+    },
+    {
+      "id": "amsterdam",
+      "country": "netherlands",
+      "name": "Amsterdam",
+      "ll": [
+        4.9041,
+        52.3676
+      ],
+      "tagline": "A city built on water, ruled by bicycles.",
+      "cover": "netherlands/amsterdam/img_9792",
+      "guideCover": "netherlands/amsterdam/img_9800",
+      "highlights": [
+        "The canal ring",
+        "Anne Frank House",
+        "Amsterdam Light Festival"
+      ],
+      "guide": [
+        [
+          "History",
+          [
+            "Grew from a dam on the river <b>Amstel</b> in the 13th century",
+            "The <b>Dutch Golden Age</b> of the 17th century built the canal ring",
+            "The 17th-century <b>canal ring</b> is a UNESCO World Heritage site (2010)"
+          ]
+        ],
+        [
+          "Landmarks",
+          [
+            "<b>Centraal Station</b> and the red-brick Damrak",
+            "<b>Royal Palace</b> and the National Monument on Dam Square",
+            "<b>Anne Frank House</b> and the Westerkerk"
+          ]
+        ],
+        [
+          "Food",
+          [
+            "<b>Stroopwafel</b> fresh from a market stall",
+            "<b>Poffertjes</b> and <b>bitterballen</b>",
+            "<b>Haring</b> from a street cart, for the brave"
+          ]
+        ],
+        [
+          "Getting around",
+          [
+            "Almost everyone cycles — <b>watch for bike lanes</b> before stepping off the pavement",
+            "The centre is small and flat, ideal on <b>foot</b>",
+            "<b>Trams</b> and canal boats fill the gaps"
+          ]
+        ],
+        [
+          "Hidden gems",
+          [
+            "<b>Begijnhof</b>, a quiet courtyard hidden behind a gate",
+            "The canals of the <b>Jordaan</b> district",
+            "The quiet bridges after dark during the <b>Light Festival</b>"
+          ]
+        ],
+        [
+          "Traveller tips",
+          [
+            "Book the <b>Anne Frank House</b> weeks ahead — tickets sell out",
+            "Never walk in the <b>red bike lanes</b>",
+            "A winter visit means the <b>Light Festival</b> and fewer crowds"
+          ]
+        ]
+      ],
+      "intro": "Amsterdam is built on a single beautiful idea: the canal. Tall, narrow houses lean over the water, bicycles outnumber everything, and in winter the whole centre is covered in light installations. It is a city made to be walked slowly, with a stroopwafel in one hand.",
+      "duration": "2–3 days",
+      "timeline": [
+        [
+          "c. 1275",
+          "A dam on the Amstel gives the settlement its name"
+        ],
+        [
+          "1602",
+          "The Dutch East India Company (VOC) is founded"
+        ],
+        [
+          "1613",
+          "Work begins on the canal ring"
+        ],
+        [
+          "1648",
+          "The new Town Hall, today's Royal Palace, is begun on Dam Square"
+        ],
+        [
+          "1889",
+          "Centraal Station opens"
+        ],
+        [
+          "1942",
+          "The Frank family goes into hiding in the Prinsengracht annex"
+        ],
+        [
+          "2010",
+          "The canal ring joins the UNESCO World Heritage list"
+        ]
+      ],
+      "landmarks": [
+        {
+          "name": "Centraal Station",
+          "photo": "netherlands/amsterdam/img_9788",
+          "text": "Pierre Cuypers' neo-Renaissance station, opened in 1889, built on three artificial islands in the IJ and the gateway to the city."
+        },
+        {
+          "name": "The canal ring",
+          "photo": "netherlands/amsterdam/img_9792",
+          "text": "Narrow gabled houses leaning over the water, with hooks on the roofs for hauling furniture. This is the Amsterdam of the Golden Age."
+        },
+        {
+          "name": "Royal Palace",
+          "photo": "netherlands/amsterdam/img_9800",
+          "text": "Built as the city hall between 1648 and 1665, a monument to the wealth of the Dutch Republic. Today it is used by the monarch for state occasions."
+        },
+        {
+          "name": "National Monument",
+          "photo": "netherlands/amsterdam/img_9806",
+          "text": "A white obelisk on Dam Square, unveiled in 1956, in memory of the victims of the Second World War."
+        },
+        {
+          "name": "Anne Frank House",
+          "photo": "netherlands/amsterdam/img_9822",
+          "text": "The canal house on the Prinsengracht where Anne Frank and seven others hid from July 1942 to August 1944. Now a museum."
+        },
+        {
+          "name": "Westerkerk",
+          "photo": "netherlands/amsterdam/img_9824",
+          "text": "A Protestant church from 1631 with the tallest church tower in the city. Rembrandt is buried here."
+        }
+      ],
+      "extras": {
+        "Museums": [
+          "<b>Rijksmuseum</b> — Rembrandt's Night Watch",
+          "<b>Van Gogh Museum</b> — the largest collection of his work",
+          "<b>Anne Frank House</b> — book tickets well ahead"
+        ],
+        "Shopping": [
+          "The floating <b>Bloemenmarkt</b> for tulip bulbs",
+          "The <b>Nine Streets</b> for independent boutiques",
+          "<b>Albert Cuyp Market</b> for food and everyday finds"
+        ],
+        "Free things to do": [
+          "Walk the <b>canal ring</b> at your own pace",
+          "Visit the <b>Begijnhof</b> courtyard",
+          "See the <b>Light Festival</b> installations from the bridges"
+        ],
+        "Day trips": [
+          "<b>Zaanse Schans</b> — windmills",
+          "<b>Haarlem</b> and its beaches",
+          "<b>Utrecht</b> and <b>Delft</b>, both under an hour away"
+        ]
+      }
+    }
+  ],
+  "notes": [
+    {
+      "city": "krakow",
+      "photo": "poland/krakow/img_8232",
+      "title": "Acrobats above the <em>river</em>",
+      "text": "The Father Bernatek Footbridge links Kazimierz, the old Jewish quarter, with Podgórze on the other bank. Look up as you cross: sculpted acrobats balance on the cables over your head, as if the bridge itself were a circus act."
+    },
+    {
+      "city": "krakow",
+      "photo": "poland/krakow/img_8144",
+      "title": "A hill that <em>crowned</em> kings",
+      "text": "Wawel Hill was the seat of Polish monarchs for centuries. Even after the capital moved to Warsaw in 1596, kings were still crowned and buried in its cathedral. In October the ivy on the castle walls turns the colour of embers."
+    },
+    {
+      "city": "prague",
+      "photo": "czechia/prague/img_8319",
+      "title": "The man who <em>hangs</em> on",
+      "text": "High above an Old Town street, a small bronze Sigmund Freud dangles from a pole by one hand. It is a work by David Černý, the city's favourite provocateur — and more than one passer-by is said to have mistaken it for a real emergency."
+    },
+    {
+      "city": "prague",
+      "photo": "czechia/prague/img_8373",
+      "title": "A building that <em>dances</em>",
+      "text": "Designed by Vlado Milunić and Frank Gehry and finished in 1996, the Dancing House leans and twists on the Vltava embankment. Locals nicknamed its two towers “Fred and Ginger”. From the riverbank, the glass tower really does look caught mid-step."
+    },
+    {
+      "city": "berlin",
+      "photo": "germany/berlin/img_8738",
+      "title": "The little man who <em>survived</em> the Wall",
+      "text": "The Ampelmann, East Berlin's hat-wearing traffic-light figure, was designed in 1961. When Germany reunified, he was meant to disappear — but Berliners campaigned to keep him, and today he still tells you when to walk."
+    },
+    {
+      "city": "berlin",
+      "photo": "germany/berlin/img_8822",
+      "title": "A kiss on the <em>Wall</em>",
+      "text": "The East Side Gallery is the longest surviving stretch of the Berlin Wall, painted by artists from around the world in 1990. Its most famous mural, by Dmitri Vrubel, shows Brezhnev and Honecker locked in a socialist “fraternal kiss”."
+    },
+    {
+      "city": "vienna",
+      "photo": "austria/vienna/img_9380",
+      "title": "A clock that <em>parades</em> history",
+      "text": "The Ankeruhr, an art nouveau clock built across a street by Franz von Matsch in 1914, sends a procession of historical figures sliding past once a day, from Marcus Aurelius to Joseph Haydn. Each moves along the bridge between the buildings to its own music."
+    },
+    {
+      "city": "vienna",
+      "photo": "austria/vienna/img_9357",
+      "title": "Advent in <em>carousel</em> light",
+      "text": "From mid-November the square in front of the Rathaus fills with stalls, punch and a merry-go-round. Vienna's Christkindlmarkt is one of the oldest in Europe and one of the most photographed after dark."
+    },
+    {
+      "city": "budapest",
+      "photo": "hungary/budapest/img_8898",
+      "title": "A station for <em>paprika</em>",
+      "text": "The Great Market Hall opened in 1897 under a roof of coloured tiles. Inside, strings of red paprika hang beside salami, honey and lángos, and the upper gallery is the place to eat while watching the crowd below."
+    },
+    {
+      "city": "budapest",
+      "photo": "hungary/budapest/img_9160",
+      "title": "A green bridge with <em>wings</em>",
+      "text": "Liberty Bridge opened in 1896 for the Millennium celebrations. Its green steel arches are topped with mythical Turul birds, and after dark the bridge is outlined in light between Buda and Pest."
+    },
+    {
+      "city": "paris",
+      "photo": "france/paris/img_9512",
+      "title": "A small painting, a very <em>big</em> crowd",
+      "text": "The Mona Lisa is only 77 cm tall and hangs behind glass, yet hundreds of people crowd in front of her every hour, phones raised. The best view, strangely, is on your own phone, from the other side of the room."
+    },
+    {
+      "city": "paris",
+      "photo": "france/paris/img_9666",
+      "title": "The shop that <em>reads</em> you",
+      "text": "Shakespeare and Company is a legendary English-language bookshop on the Left Bank, facing Notre-Dame across the Seine. Writers have slept among its shelves for decades, and it is still one of the best places in Paris to lose an hour."
+    },
+    {
+      "city": "brussels",
+      "photo": "belgium/brussels/img_9737",
+      "title": "Heroes on the <em>walls</em>",
+      "text": "Brussels is the capital of the Belgian comic strip. More than fifty murals of comic characters are painted across the city centre, and finding them is a good excuse to walk the side streets away from the Grand-Place."
+    },
+    {
+      "city": "brussels",
+      "photo": "belgium/brussels/img_9783",
+      "title": "The square that <em>glows</em> red",
+      "text": "After dark in winter the Town Hall tower on the Grand-Place is bathed in coloured light. The guildhalls glow gold around it, and the whole square becomes a theatre with the sky as its roof."
+    },
+    {
+      "city": "amsterdam",
+      "photo": "netherlands/amsterdam/img_9852",
+      "title": "A canal full of <em>light</em>",
+      "text": "From late November to mid-January the Amsterdam Light Festival turns the canals into a gallery. Artists install glowing sculptures along the water, and boats drift past them in the dark."
+    },
+    {
+      "city": "amsterdam",
+      "photo": "netherlands/amsterdam/img_9836",
+      "title": "Tulips in <em>December</em>",
+      "text": "The Bloemenmarkt is the world's only floating flower market, with stalls on barges along the Singel. Even in winter there are bulbs and cut tulips, grown in greenhouses, in every colour you can ask for."
+    }
+  ]
+}
